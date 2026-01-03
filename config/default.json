@@ -1,0 +1,61 @@
+{
+  "camera": {
+    "device": "/dev/video0",
+    "width": 640,
+    "height": 480,
+    "fps": 15
+  },
+  "inference": {
+    "process_every_n_frames": 1,
+    "min_detection_confidence": 0.5,
+    "use_face_mesh": true
+  },
+  "mouth_region": {
+    "x_offset": 0.32,
+    "y_offset": 0.60,
+    "width": 0.42,
+    "height": 0.28,
+    "inner_ratio": 0.78
+  },
+  "contact": {
+    "distance_threshold": 0.10,
+    "require_inside_mouth": true,
+    "min_fingertips_in_mouth": 1,
+    "require_hand_detected": true,
+    "min_consecutive_frames": 3
+  },
+  "episode": {
+    "min_start_seconds": 0.70,
+    "end_gap_seconds": 0.80,
+    "min_duration_seconds": 1.00
+  },
+  "stimulus": {
+    "sound": {
+      "enabled": true,
+      "cooldown_seconds": 10
+    },
+    "desktop_notify": {
+      "enabled": true,
+      "cooldown_seconds": 30
+    },
+    "email": {
+      "enabled": true,
+      "cooldown_seconds": 15,
+      "provider": "gmail_api",
+      "credentials_file": "config/gmail_credentials.json",
+      "token_file": "config/gmail_token.json",
+      "from_addr": "periniz93@gmail.com",
+      "to_addr": "periniz93@gmail.com",
+      "subject_prefix": "[nailbite]",
+      "send_thumbnail": true,
+      "body_text": "STOP BITING YOUR NAILS"
+    }
+  },
+  "logging": {
+    "log_dir": "logs",
+    "save_thumbnails": true,
+    "thumbnail_format": "jpg",
+    "positive_subdir": "positives",
+    "candidate_subdir": "candidates"
+  }
+}

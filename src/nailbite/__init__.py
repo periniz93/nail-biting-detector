@@ -1,0 +1,1 @@
+"""Nail-biting detector package."""
