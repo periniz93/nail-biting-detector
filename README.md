@@ -96,3 +96,7 @@ PYTHONPATH=src python -m nailbite.auth_gmail --config config/default.json
 - Implement rule-based contact + state machine.
 - Add sound + desktop notification.
 - Add jsonl logging and thumbnails.
+
+## Changelog
+
+See `CHANGELOG.readme` for a high-level timeline of major checkpoints.

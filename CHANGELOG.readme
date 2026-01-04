@@ -1,0 +1,25 @@
+# Changelog (conversation checkpoints)
+
+## 2026-01-01
+
+- Initialized repo structure, config, and module stubs.
+- Implemented latest-frame capture loop and preview window.
+- Added Mediapipe Hands + Face Mesh with overlays and tuned mouth/inner mouth boxes.
+- Implemented rule-based contact features and episode state machine.
+- Added JSONL logging + thumbnail capture with positives/candidates folders.
+- Added Gmail API OAuth flow and email/MMS sending on episode start.
+- Added run scripts for preview and headless operation.
+
+## Current behavior
+
+- Positive episodes are detected with debounce and consecutive-frame requirements.
+- Event logs are written to `logs/events.jsonl`.
+- Thumbnails saved under `logs/positives/` and `logs/candidates/`.
+- Email sent on episode start with message text and attached image.
+
+## Next steps (optional)
+
+- Add velocity filter to reduce false positives from fast hand motion.
+- Add z-depth (landmark z) heuristic to discount hands in front of face.
+- Add systemd service for always-on use.
+- Add a small labeling helper to tag candidates/positives quickly.
